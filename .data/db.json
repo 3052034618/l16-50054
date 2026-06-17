@@ -1,0 +1,876 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "username": "admin",
+      "role": "ADMIN",
+      "displayName": "系统管理员",
+      "createdAt": 1781692458
+    },
+    {
+      "id": "reviewer-001",
+      "username": "reviewer1",
+      "role": "REVIEWER",
+      "displayName": "审核员小张",
+      "createdAt": 1781692458
+    },
+    {
+      "id": "reviewer-002",
+      "username": "reviewer2",
+      "role": "REVIEWER",
+      "displayName": "审核员小李",
+      "createdAt": 1781692458
+    },
+    {
+      "id": "reviewer-003",
+      "username": "reviewer3",
+      "role": "REVIEWER",
+      "displayName": "审核员小王",
+      "createdAt": 1781692458
+    }
+  ],
+  "contentItems": [
+    {
+      "id": "cnt-1781692770206-0n1l8x",
+      "type": "text",
+      "content": "你好，我是新来的用户，请多关照！",
+      "source": "shop-app",
+      "bizId": "biz-1781692770206-0-rgqr",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 6
+    },
+    {
+      "id": "cnt-1781692770283-o2vqp5",
+      "type": "text",
+      "content": "欢迎来到赌场官网，注册即送彩金，下注赢大钱",
+      "source": "social-feed",
+      "bizId": "biz-1781692770283-1-6ckl",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 32,
+      "autoViolationTypes": [
+        "GAMBLING"
+      ]
+    },
+    {
+      "id": "cnt-1781692770289-01cbko",
+      "type": "text",
+      "content": "新品上市，限时五折优惠，点击链接立即购买 http://shop.example.com/buy?id=12345，扫码加微信领取优惠券",
+      "source": "shop-app",
+      "bizId": "biz-1781692770289-2-63n4",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 45,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770295-sz5tdz",
+      "type": "image",
+      "content": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800",
+      "source": "comment-center",
+      "bizId": "biz-1781692770295-3-eewl",
+      "submitTime": 1781692770,
+      "finalStatus": "REJECTED",
+      "autoResult": "REJECTED",
+      "autoScore": 96,
+      "autoViolationTypes": [
+        "PORNOGRAPHY"
+      ]
+    },
+    {
+      "id": "cnt-1781692770302-7jgu98",
+      "type": "image",
+      "content": "https://example.com/product-img-001.jpg",
+      "source": "comment-center",
+      "bizId": "biz-1781692770302-4-me4p",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 67,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770308-dusjrl",
+      "type": "image",
+      "content": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+      "source": "social-feed",
+      "bizId": "biz-1781692770308-5-f64v",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 54,
+      "autoViolationTypes": [
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cnt-1781692770314-ff1kgq",
+      "type": "text",
+      "content": "新品上市，限时五折优惠，点击链接立即购买 http://shop.example.com/buy?id=12345，扫码加微信领取优惠券",
+      "source": "upload-gateway",
+      "bizId": "biz-1781692770314-6-4x1b",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 34,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770320-ehv5jr",
+      "type": "text",
+      "content": "今天学习了很多新知识，感觉收获很大",
+      "source": "shop-app",
+      "bizId": "biz-1781692770320-7-yu2a",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 0
+    },
+    {
+      "id": "cnt-1781692770327-kyiu9x",
+      "type": "text",
+      "content": "新品上市，限时五折优惠，点击链接立即购买 http://shop.example.com/buy?id=12345，扫码加微信领取优惠券",
+      "source": "comment-center",
+      "bizId": "biz-1781692770327-8-rg5b",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 22,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770333-1xd1bd",
+      "type": "image",
+      "content": "https://example.com/weapon-collection.jpg",
+      "source": "social-feed",
+      "bizId": "biz-1781692770333-9-lyg1",
+      "submitTime": 1781692770,
+      "finalStatus": "REJECTED",
+      "autoResult": "REJECTED",
+      "autoScore": 91,
+      "autoViolationTypes": [
+        "VIOLENCE"
+      ]
+    },
+    {
+      "id": "cnt-1781692770351-svg8eq",
+      "type": "image",
+      "content": "https://example.com/product-img-001.jpg",
+      "source": "social-feed",
+      "bizId": "biz-1781692770351-10-isqh",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 72,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770359-7pa05a",
+      "type": "text",
+      "content": "新品上市，限时五折优惠，点击链接立即购买 http://shop.example.com/buy?id=12345，扫码加微信领取优惠券",
+      "source": "social-feed",
+      "bizId": "biz-1781692770359-11-9gsq",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 29,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770366-hm69fv",
+      "type": "image",
+      "content": "https://example.com/sexy-lingerie-2024.jpg",
+      "source": "live-platform",
+      "bizId": "biz-1781692770365-12-ithv",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 86,
+      "autoViolationTypes": [
+        "PORNOGRAPHY"
+      ]
+    },
+    {
+      "id": "cnt-1781692770372-nf5mxi",
+      "type": "text",
+      "content": "今天天气真好，我们一起去公园散步吧！",
+      "source": "social-feed",
+      "bizId": "biz-1781692770371-13-sj5y",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 2
+    },
+    {
+      "id": "cnt-1781692770385-by3rp0",
+      "type": "image",
+      "content": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800",
+      "source": "comment-center",
+      "bizId": "biz-1781692770385-14-rqcq",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 12
+    },
+    {
+      "id": "cnt-1781692770392-i0hmf1",
+      "type": "image",
+      "content": "https://example.com/sexy-lingerie-2024.jpg",
+      "source": "upload-gateway",
+      "bizId": "biz-1781692770392-15-tpuw",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 82,
+      "autoViolationTypes": [
+        "PORNOGRAPHY"
+      ]
+    },
+    {
+      "id": "cnt-1781692770401-axg5gi",
+      "type": "text",
+      "content": "你好，我是新来的用户，请多关照！",
+      "source": "shop-app",
+      "bizId": "biz-1781692770401-16-y6ra",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 12
+    },
+    {
+      "id": "cnt-1781692770409-9kg79p",
+      "type": "text",
+      "content": "购买毒品请私信我，价格优惠，质量保证",
+      "source": "comment-center",
+      "bizId": "biz-1781692770409-17-654p",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 67,
+      "autoViolationTypes": [
+        "ADVERTISEMENT",
+        "DRUGS"
+      ]
+    },
+    {
+      "id": "cnt-1781692770415-gu23fw",
+      "type": "text",
+      "content": "【官方推广】点击链接扫码下单，前100名立减100元，vx：buy888",
+      "source": "social-feed",
+      "bizId": "biz-1781692770415-18-kp98",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 23,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770421-rhhwzb",
+      "type": "text",
+      "content": "新品上市，限时五折优惠，点击链接立即购买 http://shop.example.com/buy?id=12345，扫码加微信领取优惠券",
+      "source": "live-platform",
+      "bizId": "biz-1781692770421-19-fz6w",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 22,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770427-tavxyv",
+      "type": "text",
+      "content": "你好，我是新来的用户，请多关照！",
+      "source": "comment-center",
+      "bizId": "biz-1781692770427-20-pdn6",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 10
+    },
+    {
+      "id": "cnt-1781692770434-i74uap",
+      "type": "text",
+      "content": "今天天气真好，我们一起去公园散步吧！",
+      "source": "comment-center",
+      "bizId": "biz-1781692770434-21-chsh",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 1
+    },
+    {
+      "id": "cnt-1781692770441-upuxoa",
+      "type": "text",
+      "content": "那个人种就是垃圾，全都是废物",
+      "source": "social-feed",
+      "bizId": "biz-1781692770441-22-kt6i",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 4
+    },
+    {
+      "id": "cnt-1781692770447-a6aid9",
+      "type": "image",
+      "content": "https://example.com/weapon-collection.jpg",
+      "source": "social-feed",
+      "bizId": "biz-1781692770447-23-rqkq",
+      "submitTime": 1781692770,
+      "finalStatus": "REJECTED",
+      "autoResult": "REJECTED",
+      "autoScore": 90,
+      "autoViolationTypes": [
+        "VIOLENCE"
+      ]
+    },
+    {
+      "id": "cnt-1781692770455-nytzy8",
+      "type": "image",
+      "content": "https://example.com/product-img-001.jpg",
+      "source": "upload-gateway",
+      "bizId": "biz-1781692770455-24-wut8",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 69,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770460-rl5x4n",
+      "type": "image",
+      "content": "https://example.com/sexy-lingerie-2024.jpg",
+      "source": "social-feed",
+      "bizId": "biz-1781692770460-25-fqbk",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 85,
+      "autoViolationTypes": [
+        "PORNOGRAPHY"
+      ]
+    },
+    {
+      "id": "cnt-1781692770468-pkywhq",
+      "type": "text",
+      "content": "【官方推广】点击链接扫码下单，前100名立减100元，vx：buy888",
+      "source": "shop-app",
+      "bizId": "biz-1781692770468-26-sc3s",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 24,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770473-01hvws",
+      "type": "image",
+      "content": "https://example.com/product-img-001.jpg",
+      "source": "comment-center",
+      "bizId": "biz-1781692770473-27-1m24",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 67,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770479-vdmuhy",
+      "type": "text",
+      "content": "今天天气真好，我们一起去公园散步吧！",
+      "source": "shop-app",
+      "bizId": "biz-1781692770479-28-jbxm",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 6
+    },
+    {
+      "id": "cnt-1781692770484-fubpnu",
+      "type": "text",
+      "content": "【官方推广】点击链接扫码下单，前100名立减100元，vx：buy888",
+      "source": "shop-app",
+      "bizId": "biz-1781692770484-29-gypv",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 21,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770490-d8ff44",
+      "type": "text",
+      "content": "今天天气真好，我们一起去公园散步吧！",
+      "source": "comment-center",
+      "bizId": "biz-1781692770490-30-myuc",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 1
+    },
+    {
+      "id": "cnt-1781692770496-neu29h",
+      "type": "text",
+      "content": "今天学习了很多新知识，感觉收获很大",
+      "source": "live-platform",
+      "bizId": "biz-1781692770496-31-cksz",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 5
+    },
+    {
+      "id": "cnt-1781692770503-055m7w",
+      "type": "image",
+      "content": "https://example.com/nude-art.jpeg",
+      "source": "shop-app",
+      "bizId": "biz-1781692770503-32-9g25",
+      "submitTime": 1781692770,
+      "finalStatus": "REJECTED",
+      "autoResult": "REJECTED",
+      "autoScore": 93,
+      "autoViolationTypes": [
+        "PORNOGRAPHY"
+      ]
+    },
+    {
+      "id": "cnt-1781692770509-vwfcwp",
+      "type": "text",
+      "content": "欢迎来到赌场官网，注册即送彩金，下注赢大钱",
+      "source": "upload-gateway",
+      "bizId": "biz-1781692770509-33-0b2n",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 21,
+      "autoViolationTypes": [
+        "GAMBLING"
+      ]
+    },
+    {
+      "id": "cnt-1781692770515-pcxkr9",
+      "type": "text",
+      "content": "这个电影的打斗场面真精彩，特效做得很棒",
+      "source": "comment-center",
+      "bizId": "biz-1781692770515-34-bicn",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 36,
+      "autoViolationTypes": [
+        "VIOLENCE"
+      ]
+    },
+    {
+      "id": "cnt-1781692770521-7eqmrc",
+      "type": "text",
+      "content": "你好，我是新来的用户，请多关照！",
+      "source": "live-platform",
+      "bizId": "biz-1781692770521-35-yh7c",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 14
+    },
+    {
+      "id": "cnt-1781692770527-i0wmy2",
+      "type": "text",
+      "content": "你好，我是新来的用户，请多关照！",
+      "source": "upload-gateway",
+      "bizId": "biz-1781692770527-36-airg",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 6
+    },
+    {
+      "id": "cnt-1781692770532-7whu9e",
+      "type": "text",
+      "content": "【官方推广】点击链接扫码下单，前100名立减100元，vx：buy888",
+      "source": "live-platform",
+      "bizId": "biz-1781692770532-37-lppt",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 37,
+      "autoViolationTypes": [
+        "ADVERTISEMENT"
+      ]
+    },
+    {
+      "id": "cnt-1781692770538-0305nv",
+      "type": "text",
+      "content": "今天学习了很多新知识，感觉收获很大",
+      "source": "live-platform",
+      "bizId": "biz-1781692770538-38-wu3b",
+      "submitTime": 1781692770,
+      "finalStatus": "PASSED",
+      "autoResult": "PASSED",
+      "autoScore": 4
+    },
+    {
+      "id": "cnt-1781692770544-z5fxdx",
+      "type": "text",
+      "content": "这个电影的打斗场面真精彩，特效做得很棒",
+      "source": "live-platform",
+      "bizId": "biz-1781692770544-39-45o4",
+      "submitTime": 1781692770,
+      "finalStatus": "PENDING",
+      "autoResult": "NEEDS_REVIEW",
+      "autoScore": 23,
+      "autoViolationTypes": [
+        "VIOLENCE"
+      ]
+    }
+  ],
+  "violationTypes": [
+    {
+      "code": "PORNOGRAPHY",
+      "name": "色情",
+      "description": "包含色情、低俗内容",
+      "sortOrder": 1,
+      "enabled": true
+    },
+    {
+      "code": "VIOLENCE",
+      "name": "暴力",
+      "description": "包含暴力、血腥内容",
+      "sortOrder": 2,
+      "enabled": true
+    },
+    {
+      "code": "ADVERTISEMENT",
+      "name": "广告",
+      "description": "垃圾广告、营销信息",
+      "sortOrder": 3,
+      "enabled": true
+    },
+    {
+      "code": "POLITICS",
+      "name": "政治敏感",
+      "description": "涉及政治敏感话题",
+      "sortOrder": 4,
+      "enabled": true
+    },
+    {
+      "code": "GAMBLING",
+      "name": "赌博",
+      "description": "赌博相关内容",
+      "sortOrder": 5,
+      "enabled": true
+    },
+    {
+      "code": "DRUGS",
+      "name": "毒品",
+      "description": "毒品相关内容",
+      "sortOrder": 6,
+      "enabled": true
+    },
+    {
+      "code": "HATE_SPEECH",
+      "name": "仇恨言论",
+      "description": "歧视、仇恨言论",
+      "sortOrder": 7,
+      "enabled": true
+    },
+    {
+      "code": "OTHER",
+      "name": "其他违规",
+      "description": "其他违规类型",
+      "sortOrder": 99,
+      "enabled": true
+    }
+  ],
+  "webhookConfigs": [
+    {
+      "id": "wh-001",
+      "url": "https://example.com/webhook/moderation",
+      "secret": "secret-key-12345",
+      "events": [
+        "content.passed",
+        "content.rejected",
+        "content.needs_review"
+      ],
+      "maxRetries": 3,
+      "retryInterval": 60,
+      "backoffMultiplier": 2,
+      "enabled": true,
+      "createdAt": 1781692458
+    }
+  ],
+  "webhookLogs": [
+    {
+      "webhookId": "wh-001",
+      "event": "content.rejected",
+      "contentId": "cnt-1781692770295-sz5tdz",
+      "payload": "{\"event\":\"content.rejected\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770295-sz5tdz\",\"type\":\"image\",\"contentUrl\":\"https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800\",\"source\":\"comment-center\",\"bizId\":\"biz-1781692770295-3-eewl\",\"submitTime\":1781692770,\"finalStatus\":\"REJECTED\",\"autoResult\":\"REJECTED\",\"autoScore\":96,\"autoViolationTypes\":[\"PORNOGRAPHY\"]}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770385-9fuy0p"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770385-by3rp0",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770385-by3rp0\",\"type\":\"image\",\"contentUrl\":\"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800\",\"source\":\"comment-center\",\"bizId\":\"biz-1781692770385-14-rqcq\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":12}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770406-87605o"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770206-0n1l8x",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770206-0n1l8x\",\"type\":\"text\",\"content\":\"你好，我是新来的用户，请多关照！\",\"source\":\"shop-app\",\"bizId\":\"biz-1781692770206-0-rgqr\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":6}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770412-ucz8dq"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.rejected",
+      "contentId": "cnt-1781692770333-1xd1bd",
+      "payload": "{\"event\":\"content.rejected\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770333-1xd1bd\",\"type\":\"image\",\"contentUrl\":\"https://example.com/weapon-collection.jpg\",\"source\":\"social-feed\",\"bizId\":\"biz-1781692770333-9-lyg1\",\"submitTime\":1781692770,\"finalStatus\":\"REJECTED\",\"autoResult\":\"REJECTED\",\"autoScore\":91,\"autoViolationTypes\":[\"VIOLENCE\"]}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770421-ldxqjb"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770434-i74uap",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770434-i74uap\",\"type\":\"text\",\"content\":\"今天天气真好，我们一起去公园散步吧！\",\"source\":\"comment-center\",\"bizId\":\"biz-1781692770434-21-chsh\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":1}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770455-eucx2d"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770441-upuxoa",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770441-upuxoa\",\"type\":\"text\",\"content\":\"那个人种就是垃圾，全都是废物\",\"source\":\"social-feed\",\"bizId\":\"biz-1781692770441-22-kt6i\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":4}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770463-r5ksmw"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770372-nf5mxi",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770372-nf5mxi\",\"type\":\"text\",\"content\":\"今天天气真好，我们一起去公园散步吧！\",\"source\":\"social-feed\",\"bizId\":\"biz-1781692770371-13-sj5y\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":2}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770467-o26s2g"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770427-tavxyv",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770427-tavxyv\",\"type\":\"text\",\"content\":\"你好，我是新来的用户，请多关照！\",\"source\":\"comment-center\",\"bizId\":\"biz-1781692770427-20-pdn6\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":10}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770488-kyktpm"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770479-vdmuhy",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770479-vdmuhy\",\"type\":\"text\",\"content\":\"今天天气真好，我们一起去公园散步吧！\",\"source\":\"shop-app\",\"bizId\":\"biz-1781692770479-28-jbxm\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":6}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770502-aplfz5"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770401-axg5gi",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770401-axg5gi\",\"type\":\"text\",\"content\":\"你好，我是新来的用户，请多关照！\",\"source\":\"shop-app\",\"bizId\":\"biz-1781692770401-16-y6ra\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":12}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770507-a6rniu"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770496-neu29h",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770496-neu29h\",\"type\":\"text\",\"content\":\"今天学习了很多新知识，感觉收获很大\",\"source\":\"live-platform\",\"bizId\":\"biz-1781692770496-31-cksz\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":5}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770517-9stt2a"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.rejected",
+      "contentId": "cnt-1781692770503-055m7w",
+      "payload": "{\"event\":\"content.rejected\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770503-055m7w\",\"type\":\"image\",\"contentUrl\":\"https://example.com/nude-art.jpeg\",\"source\":\"shop-app\",\"bizId\":\"biz-1781692770503-32-9g25\",\"submitTime\":1781692770,\"finalStatus\":\"REJECTED\",\"autoResult\":\"REJECTED\",\"autoScore\":93,\"autoViolationTypes\":[\"PORNOGRAPHY\"]}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770523-st397v"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770521-7eqmrc",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770521-7eqmrc\",\"type\":\"text\",\"content\":\"你好，我是新来的用户，请多关照！\",\"source\":\"live-platform\",\"bizId\":\"biz-1781692770521-35-yh7c\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":14}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770541-97nvj6"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770527-i0wmy2",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770527-i0wmy2\",\"type\":\"text\",\"content\":\"你好，我是新来的用户，请多关照！\",\"source\":\"upload-gateway\",\"bizId\":\"biz-1781692770527-36-airg\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":6}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770547-41nnaz"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770490-d8ff44",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770490-d8ff44\",\"type\":\"text\",\"content\":\"今天天气真好，我们一起去公园散步吧！\",\"source\":\"comment-center\",\"bizId\":\"biz-1781692770490-30-myuc\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":1}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770553-wdzh5n"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770538-0305nv",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770538-0305nv\",\"type\":\"text\",\"content\":\"今天学习了很多新知识，感觉收获很大\",\"source\":\"live-platform\",\"bizId\":\"biz-1781692770538-38-wu3b\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":4}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770558-xrczqh"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.passed",
+      "contentId": "cnt-1781692770320-ehv5jr",
+      "payload": "{\"event\":\"content.passed\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770320-ehv5jr\",\"type\":\"text\",\"content\":\"今天学习了很多新知识，感觉收获很大\",\"source\":\"shop-app\",\"bizId\":\"biz-1781692770320-7-yu2a\",\"submitTime\":1781692770,\"finalStatus\":\"PASSED\",\"autoResult\":\"PASSED\",\"autoScore\":0}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770707-vv7wij"
+    },
+    {
+      "webhookId": "wh-001",
+      "event": "content.rejected",
+      "contentId": "cnt-1781692770447-a6aid9",
+      "payload": "{\"event\":\"content.rejected\",\"timestamp\":1781692770,\"data\":{\"id\":\"cnt-1781692770447-a6aid9\",\"type\":\"image\",\"contentUrl\":\"https://example.com/weapon-collection.jpg\",\"source\":\"social-feed\",\"bizId\":\"biz-1781692770447-23-rqkq\",\"submitTime\":1781692770,\"finalStatus\":\"REJECTED\",\"autoResult\":\"REJECTED\",\"autoScore\":90,\"autoViolationTypes\":[\"VIOLENCE\"]}}",
+      "attempt": 3,
+      "maxAttempts": 3,
+      "statusCode": 405,
+      "response": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.o",
+      "success": false,
+      "createdAt": 1781692770,
+      "id": "wlog-1781692770819-psdlrk"
+    }
+  ],
+  "reviewStatsDaily": {
+    "2026-06-17": {
+      "total_submitted": 40,
+      "auto_passed": 14,
+      "auto_rejected": 4,
+      "auto_needs_review": 22,
+      "manual_passed": 0,
+      "manual_rejected": 0,
+      "total_review_seconds": 0,
+      "review_count": 0
+    }
+  }
+}
